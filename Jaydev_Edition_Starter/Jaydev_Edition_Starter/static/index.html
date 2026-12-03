@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jaydev Edition — AI Video Studio</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand">JAYDEV <span>EDITION</span></div><div class="pill">● LOCAL PERSONAL STUDIO</div></header>
+<section class="hero"><small>YOUR VIDEO WORKFLOW, IN ONE PLACE</small><h1>Make every video<br><em>clip-ready.</em></h1><p>Upload a video, choose your clip settings, and export MP4 candidates locally.</p></section>
+<main>
+<section class="panel">
+<h2>01 · Add video</h2>
+<label class="drop" for="video"><b>＋ Choose a video from your PC</b><span id="filename">MP4, MOV, MKV, WebM (local file only)</span></label>
+<input id="video" type="file" accept="video/*">
+<p class="hint">Only upload videos you own or have permission to edit. This starter does not download YouTube URLs.</p>
+</section>
+<section class="panel">
+<h2>02 · Clip settings</h2>
+<div class="grid">
+<div><label>Number of clips</label><select id="count"><option>10</option><option>15</option><option>20</option></select></div>
+<div><label>Output format</label><select id="aspect"><option value="9:16">Vertical · 9:16</option><option value="16:9">Landscape · 16:9</option><option value="1:1">Square · 1:1</option></select></div>
+<div><label>Minimum duration</label><select id="min"><option>15</option><option>20</option><option>30</option></select></div>
+<div><label>Maximum duration</label><select id="max"><option>90</option><option>60</option><option>45</option></select></div>
+</div>
+<label>Export quality</label><select id="quality"><option>1080p</option></select>
+<button id="run">CREATE CLIP CANDIDATES</button>
+<div id="status" class="status">Checking local video engine…</div>
+</section>
+<section class="panel">
+<h2>03 · Studio features</h2>
+<div class="features">
+<span>Auto clip candidates</span><span>MP4 export</span><span>Vertical / square / landscape</span><span>1080p output</span>
+<span>AI highlight ranking · planned</span><span>Auto captions · planned</span><span>Instagram hooks · planned</span><span>Titles & hashtags · planned</span>
+<span>Audio cleanup · planned</span><span>Effects & transitions · planned</span><span>Face tracking · planned</span><span>Consent-based face swap · planned</span><span>Trend-aware editing · planned</span>
+</div>
+<p class="hint">Planned means not yet implemented or connected. Face swap should only be used with the clear consent of everyone depicted, and never for deceptive or intimate imagery.</p>
+</section>
+<section class="panel"><h2>04 · Your exports</h2><div id="results" class="results">Your MP4 clips will appear here.</div></section>
+</main>
+<footer>JAYDEV EDITION · LOCAL STARTER BUILD</footer>
+<script src="/static/app.js"></script>
+</body></html>
